@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       META & SEO
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tibiao Cable Corporation – Residential Plans. High-speed fiber internet, cable TV, and telephone services for your home." />
+  <title>Residential Plans | Tibiao Cable Corporation</title>
+
+  <!-- ============================================================
+       FONTS – Syne (display) + DM Sans (body)
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- ============================================================
+       BOOTSTRAP 5 CSS
+       ============================================================ -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- ============================================================
+       BOOTSTRAP ICONS
+       ============================================================ -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- ============================================================
+       CUSTOM STYLESHEET
+       ============================================================ -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+
+      <!-- Brand / Logo -->
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="Tibiao Cable Corporation" class="nav-logo" />
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarMain" aria-controls="navbarMain"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#plans">Plans</a></li>
+
+          <!-- Pay Online Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Pay Online
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="pay-online.html">Tibiao Subscribers</a></li>
+            </ul>
+          </li>
+
+          <!-- Resources Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Resources
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="#" target="_blank" rel="noopener noreferrer">Community Channel</a></li>
+              <li><a class="dropdown-item" href="#">Careers</a></li>
+              <li><a class="dropdown-item" href="#">Speed Test</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary nav-cta" href="#contact">Contact Us</a>
+          </li>
+          
+          <!-- Social Media Icons -->
+          <li class="nav-item ms-lg-3">
+            <div class="social-icons d-flex gap-3">
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" title="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="mailto:contact@tibiocable.com" class="social-link" title="Email">
+                <i class="bi bi-envelope"></i>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- END NAVIGATION -->
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero-section" id="hero">
+    <!-- Animated background particles -->
+    <div class="hero-bg-overlay"></div>
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="container hero-content">
+      <div class="row align-items-end" style="min-height:100vh;">
+
+        <!-- LEFT – Text Column -->
+        <div class="col-lg-6 hero-text-col">
+
+          <!-- Badge -->
+          <div class="hero-badge fade-in-up" style="--delay: 0.1s">
+            <i class="bi bi-reception-4"></i>&nbsp; Fiber-Powered Internet
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-headline fade-in-up" style="--delay: 0.25s">
+            Transform Your<br/>
+            <span class="text-accent">Home</span> Entertainment
+            <br/>&amp; Connectivity
+          </h1>
+
+          <!-- Sub-copy -->
+          <p class="hero-sub fade-in-up" style="--delay: 0.4s">
+            Tibiao Cable Corporation brings you residential plans tailored to your family's needs.
+            <strong>Connecting you to what matters most.</strong>
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta-group fade-in-up" style="--delay: 0.55s">
+            <a href="#plans" class="btn btn-primary btn-lg cta-main">
+              <i class="bi bi-lightning-fill me-2"></i>Get Connected
+            </a>
+            <a href="#about" class="btn btn-outline-light btn-lg cta-ghost">
+              Learn More <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="hero-stats fade-in-up" style="--delay: 0.7s">
+            <div class="stat-item">
+              <span class="stat-number">300<span class="stat-unit">Mbps</span></span>
+              <span class="stat-label">Max Speed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">145<span class="stat-unit">+</span></span>
+              <span class="stat-label">HD Channels</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Support</span>
+            </div>
+          </div>
+
+        </div><!-- /text col -->
+
+        <!-- RIGHT – Person Photo Column -->
+        <div class="col-lg-6 hero-person-col fade-in-up" style="--delay:0.3s">
+          <div class="hero-person-wrap">
+            <!-- Soft glow behind person -->
+            <div class="hero-person-glow"></div>
+            <!-- Person cutout image – tall & prominent -->
+            <img src="images/hero-person.png"
+                 alt="TCC representative"
+                 class="hero-person-img" />
+          </div>
+        </div><!-- /person col -->
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+  <!-- END HERO -->
+
+
+
+
+  <!-- ============================================================
+       INTRO / TAGLINE SECTION
+       ============================================================ -->
+  <section class="tagline-section" id="about">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-9 reveal">
+          <p class="section-eyebrow">Our Commitment</p>
+          <h2 class="section-title">
+            Pick the speed that <span class="text-accent">rocks your world</span> — from the legendary
+            50 Mbps we're famous for to the fastest we've ever dished out!
+          </h2>
+          <p class="section-body">
+            With a perfect blend of high-speed internet and a wide range of cable TV options,
+            we're here to take your digital experience to the next level.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature Pills -->
+      <div class="row g-4 mt-4 justify-content-center">
+        <div class="col-sm-6 col-md-3 reveal" style="--rev-delay: 0.1s">
+          <div class="feature-pill">
+            <div class="pill-icon"><i class="bi bi-wifi"></i></div>
+            <span>Fiber Internet</span>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3 reveal" style="--rev-delay: 0.2s">
+          <div class="feature-pill">
+            <div class="pill-icon"><i class="bi bi-tv"></i></div>
+            <span>145+ HD Channels</span>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3 reveal" style="--rev-delay: 0.3s">
+          <div class="feature-pill">
+            <div class="pill-icon"><i class="bi bi-telephone"></i></div>
+            <span>Home Telephone</span>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3 reveal" style="--rev-delay: 0.4s">
+          <div class="feature-pill">
+            <div class="pill-icon"><i class="bi bi-headset"></i></div>
+            <span>24/7 Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END TAGLINE -->
+
+
+
+  <!-- ============================================================
+       TRIPLE PLAY SECTION
+       ============================================================ -->
+  <section class="triple-play-section" id="triple-play">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT – Text -->
+        <div class="col-lg-6 reveal">
+          <p class="section-eyebrow">Introducing</p>
+          <h2 class="tp-headline">Triple Play</h2>
+          <p class="tp-byline">by Tibiao Cable</p>
+          <p class="section-body mt-3">
+            Immerse yourself in a world where seamless connectivity meets unparalleled
+            entertainment. With phone lines, cable TV, and high-speed fiber internet,
+            we're not just connecting — we're transforming the way you experience digital life.
+          </p>
+          <p class="tp-cta-label">Be the first to embrace the future of connectivity:</p>
+          <ul class="tp-feature-list">
+            <li>
+              <span class="tp-feat-icon">🖥️</span>
+              <span><strong>Surf:</strong> Experience the speed of innovation with fast fiber internet.</span>
+            </li>
+            <li>
+              <span class="tp-feat-icon">📺</span>
+              <span><strong>Entertain:</strong> Dive into a world of endless possibilities with our diverse HD Cable TV channels.</span>
+            </li>
+            <li>
+              <span class="tp-feat-icon">📞</span>
+              <span><strong>Connect:</strong> Stay in touch with loved ones near and far with our crystal-clear phone lines.</span>
+            </li>
+          </ul>
+          <div class="tp-price-badge reveal" style="--rev-delay:0.3s">
+            <span class="tp-price-text">For only <strong>₱1,399</strong> per month</span>
+            <a href="#contact" class="btn btn-primary ms-3">Get Started</a>
+          </div>
+        </div>
+
+        <!-- RIGHT – 3D Triple Play Graphic -->
+        <div class="col-lg-6 reveal" style="--rev-delay:0.2s">
+          <div class="tp-graphic">
+            <!-- Rotating orbit ring -->
+            <div class="tp-orbit"></div>
+
+            <!-- Center bubble – Cable TV -->
+            <div class="tp-bubble tp-bubble--center">
+              <div class="tp-bubble-inner">
+                <i class="bi bi-tv-fill"></i>
+                <span>CABLE TV</span>
+              </div>
+            </div>
+
+            <!-- Top-right bubble – Phone -->
+            <div class="tp-bubble tp-bubble--phone">
+              <div class="tp-bubble-inner">
+                <i class="bi bi-telephone-fill"></i>
+                <span>PHONE</span>
+              </div>
+            </div>
+
+            <!-- Bottom-right bubble – Internet -->
+            <div class="tp-bubble tp-bubble--internet">
+              <div class="tp-bubble-inner">
+                <i class="bi bi-wifi"></i>
+                <span>INTERNET</span>
+              </div>
+            </div>
+
+            <!-- Connecting lines (SVG) – triangle: Cable TV(100,280) Phone(190,70) Internet(290,280) -->
+            <svg class="tp-lines" viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg">
+              <line x1="100" y1="280" x2="190" y2="70"  stroke="var(--clr-primary)" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+              <line x1="190" y1="70"  x2="290" y2="280" stroke="var(--clr-primary)" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+              <line x1="100" y1="280" x2="290" y2="280" stroke="var(--clr-primary)" stroke-width="2" stroke-dasharray="6 4" opacity="0.3"/>
+            </svg>
+
+            <!-- Floating label chips -->
+            <!-- "145+ Channels" aligned to Cable TV (bottom-left bubble) -->
+            <div class="tp-chip tp-chip-cable"><i class="bi bi-broadcast"></i> 145+ Channels</div>
+            <!-- "Fast Speeds" aligned to Internet bubble (bottom-right) -->
+            <div class="tp-chip tp-chip-internet"><i class="bi bi-lightning-fill"></i> Fast Speeds</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END TRIPLE PLAY -->
+
+
+  <!-- ============================================================
+       WHY CHOOSE US SECTION
+       ============================================================ -->
+  <section class="why-choose-section" id="why-choose">
+    <!-- Animated background dots grid -->
+    <div class="wc-bg-grid"></div>
+    <div class="container position-relative">
+
+      <!-- Header -->
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-8 reveal">
+          <h2 class="wc-headline">
+            Why Choose <span class="wc-accent">TIBIAO CABLE?</span>
+          </h2>
+        </div>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.05s">
+          <div class="wc-card">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-speedometer2"></i>
+            </div>
+            <h5 class="wc-card-title">Fast and Reliable</h5>
+            <p class="wc-card-body">Our internet and cable TV services are renowned for their speed and dependability. Say hello to buffer-free streaming and lag-free gaming.</p>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.15s">
+          <div class="wc-card">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-cpu-fill"></i>
+            </div>
+            <h5 class="wc-card-title">Cutting-Edge Technology</h5>
+            <p class="wc-card-body">We're committed to staying at the forefront of technology, bringing you the latest and greatest in the industry.</p>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.25s">
+          <div class="wc-card">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-headset"></i>
+            </div>
+            <h5 class="wc-card-title">24/7 Customer Support</h5>
+            <p class="wc-card-body">Our customer support team is always ready to assist you, ensuring a hassle-free experience around the clock.</p>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.35s">
+          <div class="wc-card">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-briefcase-fill"></i>
+            </div>
+            <h5 class="wc-card-title">Tailored Business Solutions</h5>
+            <p class="wc-card-body">We offer customized business packages with high-speed internet and dedicated support to meet your corporate needs.</p>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.45s">
+          <div class="wc-card">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-tv-fill"></i>
+            </div>
+            <h5 class="wc-card-title">Variety of Channels</h5>
+            <p class="wc-card-body">Our Cable TV offers a vast selection of channels to suit all tastes. From news and sports to lifestyle and entertainment, we've got it all.</p>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+        <!-- Card 6 – CTA -->
+        <div class="col-md-6 col-lg-4 reveal" style="--rev-delay:0.55s">
+          <div class="wc-card wc-card--cta">
+            <div class="wc-card-icon-wrap">
+              <i class="bi bi-rocket-takeoff-fill"></i>
+            </div>
+            <h5 class="wc-card-title">Ready to Connect?</h5>
+            <p class="wc-card-body">Join thousands of happy subscribers and experience the Tibiao Cable difference today.</p>
+            <a href="#contact" class="btn btn-primary mt-3 w-100">Apply Now</a>
+            <div class="wc-card-shine"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END WHY CHOOSE US -->
+
+  <!-- ============================================================
+       PLANS SECTION – NEW TABLE LAYOUT (ref image 2 & 3 style)
+       ============================================================ -->
+  <section class="plans-section new-plans-section" id="plans">
+    <div class="container">
+
+      <div class="row justify-content-center text-center mb-4">
+        <div class="col-lg-8 reveal">
+          <p class="section-eyebrow">Residential Plans</p>
+          <h2 class="section-title">Choose the plan that <span class="text-accent">suits you</span></h2>
+          <p class="section-body">Plans that suit your lifestyle and connectivity needs.</p>
+        </div>
+      </div>
+
+      <!-- ── NEW PRICING TABLE ── -->
+      <div class="npt-wrapper reveal">
+        <div class="npt-table">
+
+          <!-- HEADER ROW -->
+          <div class="npt-row npt-header-row">
+            <div class="npt-feature-col npt-label-cell"></div>
+
+            <!-- Starter Plan -->
+            <div class="npt-plan-col">
+              <div class="npt-plan-badge npt-badge--blue">
+                <span class="npt-badge-label">STARTER PLAN</span>
+                <span class="npt-badge-price">₱3,500</span>
+              </div>
+            </div>
+
+            <!-- Lite Plan -->
+            <div class="npt-plan-col">
+              <div class="npt-plan-badge npt-badge--dark">
+                <div class="npt-most-popular">MOST POPULAR</div>
+                <span class="npt-badge-label">LITE PLAN</span>
+                <span class="npt-badge-price">₱4,999</span>
+              </div>
+            </div>
+
+            <!-- Power+ Plan -->
+            <div class="npt-plan-col">
+              <div class="npt-plan-badge npt-badge--gold">
+                <span class="npt-badge-label">POWER+ PLAN</span>
+                <span class="npt-badge-price">₱6,999</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ROW: HD Cable TV -->
+          <div class="npt-row">
+            <div class="npt-feature-col">
+              <div class="npt-feat-icon"><i class="bi bi-tv-fill"></i></div>
+              <span class="npt-feat-name">HD Cable TV</span>
+            </div>
+            <div class="npt-plan-col"><span class="npt-val">145 SD / HD Channels</span></div>
+            <div class="npt-plan-col npt-col--featured"><span class="npt-val">145 SD / HD Channels</span></div>
+            <div class="npt-plan-col"><span class="npt-val">145 SD / HD Channels</span></div>
+          </div>
+
+          <!-- ROW: High Speed Internet -->
+          <div class="npt-row">
+            <div class="npt-feature-col">
+              <div class="npt-feat-icon"><i class="bi bi-wifi"></i></div>
+              <span class="npt-feat-name">High Speed Internet</span>
+            </div>
+            <div class="npt-plan-col"><span class="npt-val">HD Cable Plan</span></div>
+            <div class="npt-plan-col npt-col--featured">
+              <span class="npt-val"><del class="npt-del">50 Mbps</del> now <strong>100 Mbps</strong></span>
+            </div>
+            <div class="npt-plan-col">
+              <span class="npt-val"><del class="npt-del">150 Mbps</del> now <strong>300 Mbps</strong></span>
+            </div>
+          </div>
+
+          <!-- ROW: Telephone Line -->
+          <div class="npt-row">
+            <div class="npt-feature-col">
+              <div class="npt-feat-icon"><i class="bi bi-telephone-fill"></i></div>
+              <span class="npt-feat-name">Telephone Line</span>
+            </div>
+            <div class="npt-plan-col">
+              <span class="npt-no"><i class="bi bi-x-circle-fill"></i> Not included</span>
+            </div>
+            <div class="npt-plan-col npt-col--featured">
+              <span class="npt-yes"><i class="bi bi-check-circle-fill"></i> Included</span>
+            </div>
+            <div class="npt-plan-col">
+              <span class="npt-yes"><i class="bi bi-check-circle-fill"></i> Included</span>
+            </div>
+          </div>
+
+          <!-- ROW: Installation Kits -->
+          <div class="npt-row">
+            <div class="npt-feature-col">
+              <div class="npt-feat-icon"><i class="bi bi-router-fill"></i></div>
+              <div>
+                <span class="npt-feat-name">Installation Kits</span>
+                <small>(Modem, Phone, TV Box, etc)</small>
+              </div>
+            </div>
+            <div class="npt-plan-col"><span class="npt-val">Modem + TV Box</span></div>
+            <div class="npt-plan-col npt-col--featured"><span class="npt-val">Modem + TV Box + Telephone</span></div>
+            <div class="npt-plan-col"><span class="npt-val">Modem + TV Box + Telephone</span></div>
+          </div>
+
+          <!-- ROW: Installation Fee -->
+          <div class="npt-row npt-row--last">
+            <div class="npt-feature-col">
+              <div class="npt-feat-icon"><i class="bi bi-cash-stack"></i></div>
+              <div>
+                <span class="npt-feat-name">One-Time Installation Fee</span>
+                <small>(For New Subscribers)</small>
+              </div>
+            </div>
+            <div class="npt-plan-col">
+              <div class="npt-fee-box">
+                <span class="npt-fee-amt">₱292</span><span class="npt-fee-per">/month</span>
+                <small>*Staggered payment for 24 months lock-in period</small>
+              </div>
+            </div>
+            <div class="npt-plan-col npt-col--featured">
+              <div class="npt-fee-box npt-fee-box--featured">
+                <span class="npt-fee-amt">₱317</span><span class="npt-fee-per">/month</span>
+                <small>*Staggered payment for 24 months lock-in period</small>
+              </div>
+            </div>
+            <div class="npt-plan-col">
+              <div class="npt-fee-box">
+                <span class="npt-fee-amt">₱317</span><span class="npt-fee-per">/month</span>
+                <small>*Staggered payment for 24 months lock-in period</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA ROW -->
+          <div class="npt-row npt-cta-row">
+            <div class="npt-feature-col"></div>
+            <div class="npt-plan-col">
+              <a href="#contact" class="btn npt-btn npt-btn--outline">Subscribe</a>
+            </div>
+            <div class="npt-plan-col npt-col--featured">
+              <a href="#contact" class="btn npt-btn npt-btn--primary">Subscribe Now</a>
+            </div>
+            <div class="npt-plan-col">
+              <a href="#contact" class="btn npt-btn npt-btn--outline">Subscribe</a>
+            </div>
+          </div>
+
+        </div><!-- /.npt-table -->
+      </div><!-- /.npt-wrapper -->
+
+      <!-- Fine print -->
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-9 reveal">
+          <div class="fine-print">
+            <i class="bi bi-info-circle me-2"></i>
+            *30% minimum speed at 80% service reliability &nbsp;|&nbsp;
+            *Lock-in period of 24 months &nbsp;|&nbsp;
+            *Staggered payment of installation fee available upon request.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- END PLANS -->
+
+
+  <!-- ============================================================
+       TCC BUNDLE RATES SECTION (ref: image 4 flyer)
+       ============================================================ -->
+  <section class="tcc-bundle-section" id="bundle-rates">
+    <div class="container">
+
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-8 reveal">
+          <p class="section-eyebrow">TCC Fbrlink Plans</p>
+          <h2 class="section-title">Internet <span class="text-accent">&amp; Cable</span> Bundle Rates</h2>
+          <p class="section-body">Tibiao Cable Corporation — F.D. Ruiz St., Poblacion, Tibiao, Antique</p>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Internet with Cable Bundle -->
+        <div class="col-lg-6 reveal" style="--rev-delay:.1s">
+          <div class="tcc-bundle-card tcc-bundle-card--cable">
+            <div class="tcc-bundle-header">
+              <div class="tcc-bundle-icon"><i class="bi bi-collection-play-fill"></i></div>
+              <div>
+                <h4>Internet with Cable Bundle</h4>
+                <div class="tcc-bundle-kit">Bundle Kit <strong>Php. 6,999.00</strong></div>
+              </div>
+            </div>
+            <div class="tcc-bundle-features">
+              <div class="tcc-feat-row">
+                <i class="bi bi-router-fill"></i>
+                <div><strong>Double the Speed</strong><span>Unlimited Fiber Internet</span></div>
+              </div>
+              <div class="tcc-feat-row">
+                <i class="bi bi-tv-fill"></i>
+                <div>
+                  <strong>Unli Channel</strong>
+                  <span>HD Movies, Sports and more. <em>Powered by Kalibo Cable</em></span>
+                </div>
+              </div>
+            </div>
+            <div class="tcc-rates-list">
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 50 Mbps</span><span class="tcc-amount">₱1,139</span></div>
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 100 Mbps</span><span class="tcc-amount">₱1,399</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 150 Mbps</span><span class="tcc-amount">₱1,999</span></div>
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 200 Mbps</span><span class="tcc-amount">₱2,999</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 250 Mbps</span><span class="tcc-amount">₱3,999</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 300 Mbps</span><span class="tcc-amount">₱4,999</span></div>
+            </div>
+            <a href="#contact" class="btn btn-primary w-100 mt-4">Subscribe Now</a>
+          </div>
+        </div>
+
+        <!-- Internet Only -->
+        <div class="col-lg-6 reveal" style="--rev-delay:.2s">
+          <div class="tcc-bundle-card tcc-bundle-card--internet">
+            <div class="tcc-bundle-header">
+              <div class="tcc-bundle-icon"><i class="bi bi-wifi"></i></div>
+              <div>
+                <h4>Internet Only</h4>
+                <div class="tcc-bundle-kit">Starter Kit <strong>Php. 4,999.00</strong></div>
+              </div>
+            </div>
+            <div class="tcc-bundle-features">
+              <div class="tcc-feat-row">
+                <i class="bi bi-router-fill"></i>
+                <div><strong>Fiber Internet</strong><span>Fast &amp; Unlimited Connectivity</span></div>
+              </div>
+              <div class="tcc-feat-row">
+                <i class="bi bi-globe2"></i>
+                <div><strong>TCC Fbrlink</strong><span>Reliable broadband for every home</span></div>
+              </div>
+            </div>
+            <div class="tcc-rates-list">
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 50 Mbps</span><span class="tcc-amount">₱1,139</span></div>
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 100 Mbps</span><span class="tcc-amount">₱1,399</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 150 Mbps</span><span class="tcc-amount">₱1,999</span></div>
+              <div class="tcc-rate-item"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 200 Mbps</span><span class="tcc-amount">₱2,999</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 250 Mbps</span><span class="tcc-amount">₱3,999</span></div>
+              <div class="tcc-rate-item tcc-rate-item--hl"><span class="tcc-speed"><i class="bi bi-lightning-fill"></i>up to 300 Mbps</span><span class="tcc-amount">₱4,999</span></div>
+            </div>
+            <a href="#contact" class="btn btn-primary w-100 mt-4">Subscribe Now</a>
+          </div>
+        </div>
+
+      </div><!-- /.row -->
+
+      <!-- Visit / Follow CTA -->
+      <div class="row justify-content-center mt-5 reveal">
+        <div class="col-lg-7 text-center">
+          <div class="tcc-follow-banner">
+            <i class="bi bi-facebook me-2"></i>
+            Visit or Follow us:
+            <a href="https://www.facebook.com/share/1BN1Kn5e6u/" target="_blank" rel="noopener noreferrer">
+              www.facebook.com/Tibiaocablecorporation
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- END TCC BUNDLE RATES -->
+
+
+
+
+  <!-- ============================================================
+       UPLOAD SPEED BENEFITS SECTION
+       ============================================================ -->
+  <section class="benefits-section" id="benefits">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Text Column -->
+        <div class="col-lg-6 reveal">
+          <p class="section-eyebrow">Why Upload Speed Matters</p>
+          <h2 class="section-title">Speeding up your downloads is just the <span class="text-accent">beginning…</span></h2>
+          <p class="section-body">
+            Fast uploads empower you to do more. With ample upload speed, your actions
+            become quicker and sleeker.
+          </p>
+          <ul class="benefit-list">
+            <li><i class="bi bi-camera-video-fill"></i> Flawless video calls with crystal-clear audio</li>
+            <li><i class="bi bi-controller"></i> Lag-free online gaming</li>
+            <li><i class="bi bi-broadcast"></i> Effortless content streaming</li>
+            <li><i class="bi bi-cloud-upload-fill"></i> Lightning-fast file uploads</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary mt-3">
+            Apply Now <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+
+        <!-- Visual Column – animated speed graphic -->
+        <div class="col-lg-6 reveal" style="--rev-delay: 0.2s">
+          <div class="speed-visual">
+            <div class="speed-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-3"></div>
+            </div>
+            <div class="speed-center">
+              <span class="speed-center-num" id="speedCounter">0</span>
+              <span class="speed-center-unit">Mbps</span>
+            </div>
+            <!-- Orbiting icons -->
+            <div class="orbit-icon oi-1"><i class="bi bi-tv-fill"></i></div>
+            <div class="orbit-icon oi-2"><i class="bi bi-controller"></i></div>
+            <div class="orbit-icon oi-3"><i class="bi bi-camera-video-fill"></i></div>
+            <div class="orbit-icon oi-4"><i class="bi bi-cloud-fill"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END BENEFITS -->
+
+
+  <!-- ============================================================
+       TESTIMONIALS SECTION
+       ============================================================ -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6 reveal">
+          <p class="section-eyebrow">Happy Customers</p>
+          <h2 class="section-title">Here's what our <span class="text-accent">customers say</span></h2>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Testimonial 1 -->
+        <div class="col-md-6 col-lg-5 reveal" style="--rev-delay: 0.1s">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "The cable TV & Internet Services, the Technical Team has been exemplary. Just one call away, the technical team will come. They do understand the value of quick response, fast action when it comes to support."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">CM</div>
+              <div>
+                <strong>Christopher Mendenilla</strong>
+                <span>Residential Subscriber</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6 col-lg-5 reveal" style="--rev-delay: 0.2s">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "I appreciate the seamless connectivity, quick response to any technical issues, and the competitive pricing. With their dependable internet service, I can confidently meet deadlines, host virtual meetings, and maintain a smooth workflow."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">EP</div>
+              <div>
+                <strong>Ella Pelayo</strong>
+                <span>Business Subscriber</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END TESTIMONIALS -->
+
+
+  <!-- ============================================================
+       CONTACT / APPLICATION FORM SECTION
+       ============================================================ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+        <!-- Left – Contact Info -->
+        <div class="col-lg-5 reveal">
+          <p class="section-eyebrow">Reach Us</p>
+          <h2 class="section-title">Let's Get You <span class="text-accent">Connected</span></h2>
+          <p class="section-body">
+            Ready to subscribe or have questions? Fill out the form and our team will reach out to you shortly.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="ci-item">
+              <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <strong>Office Location</strong>
+                <span>Ruiz St., Poblacion, Tibiao, Antique</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <strong>Smart</strong>
+                <span>0931-778-8859</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <strong>Globe</strong>
+                <span>09158029731</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="bi bi-building"></i></div>
+              <div>
+                <strong>Landline</strong>
+                <span>036-2688101 to 8103</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right – Contact Form -->
+        <div class="col-lg-7 reveal" style="--rev-delay: 0.15s">
+          <div class="contact-form-card">
+            <h4 class="mb-4">Send Us a Message</h4>
+
+            <!-- SUCCESS ALERT (hidden by default) -->
+            <div id="formSuccess" class="alert-custom alert-success-custom d-none">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Thank you! We'll be in touch shortly.
+            </div>
+
+            <form id="contactForm" novalidate>
+
+              <div class="row g-3">
+
+                <!-- Full Name -->
+                <div class="col-sm-6">
+                  <label class="form-label" for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" class="form-control custom-input" id="fullName"
+                         placeholder="Juan dela Cruz" required />
+                  <div class="invalid-msg">Please enter your full name.</div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-sm-6">
+                  <label class="form-label" for="email">Email Address <span class="req">*</span></label>
+                  <input type="email" class="form-control custom-input" id="email"
+                         placeholder="juan@example.com" required />
+                  <div class="invalid-msg">Please enter a valid email address.</div>
+                </div>
+
+                <!-- Phone -->
+                <div class="col-sm-6">
+                  <label class="form-label" for="phone">Phone Number <span class="req">*</span></label>
+                  <input type="tel" class="form-control custom-input" id="phone"
+                         placeholder="09XX-XXX-XXXX" required />
+                  <div class="invalid-msg">Please enter a valid phone number.</div>
+                </div>
+
+                <!-- Address -->
+                <div class="col-sm-6">
+                  <label class="form-label" for="address">Address</label>
+                  <input type="text" class="form-control custom-input" id="address"
+                         placeholder="Street, Barangay, Municipality" />
+                </div>
+
+                <!-- Plan Selection -->
+                <div class="col-12">
+                  <label class="form-label" for="planSelect">Interested Plan <span class="req">*</span></label>
+                  <select class="form-select custom-input" id="planSelect" required>
+                    <option value="" disabled selected>Select a plan…</option>
+                    <optgroup label="Residential Plans">
+                      <option value="kc-triple-play">Triple Play – ₱1,399/mo (Internet + Cable TV + Phone)</option>
+                      <option value="kc-starter">TC Starter – ₱3,500/mo (HD Cable)</option>
+                      <option value="kc-lite">TC Lite – ₱4,999/mo (100 Mbps)</option>
+                      <option value="kc-power-plus">TC Power Plus – ₱6,999/mo (300 Mbps)</option>
+                    </optgroup>
+                    <optgroup label="Business Plans">
+                      <option value="kc-basic-biz">Basic Business – ₱1,999/mo (50 Mbps)</option>
+                      <option value="kc-pro-biz">Pro Business – ₱3,499/mo (100 Mbps)</option>
+                      <option value="kc-enterprise">Enterprise – ₱5,999/mo (200 Mbps)</option>
+                    </optgroup>
+                  </select>
+                  <div class="invalid-msg">Please select a plan.</div>
+                </div>
+
+                <!-- Message -->
+                <div class="col-12">
+                  <label class="form-label" for="message">Message / Questions</label>
+                  <textarea class="form-control custom-input" id="message" rows="4"
+                            placeholder="Tell us about your needs or ask a question…"></textarea>
+                </div>
+
+                <!-- Submit -->
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary w-100 btn-lg submit-btn" id="submitBtn">
+                    <span class="btn-text"><i class="bi bi-send-fill me-2"></i>Send Message</span>
+                    <span class="btn-loading d-none">
+                      <span class="spinner-border spinner-border-sm me-2"></span>Sending…
+                    </span>
+                  </button>
+                </div>
+
+              </div><!-- /.row -->
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END CONTACT -->
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <div class="footer-brand mb-3">
+            <img src="images/logo.png" alt="Tibiao Cable Corporation" class="footer-logo" />
+          </div>
+          <p class="footer-tagline">
+            Connecting families across Tibiao with high-speed fiber internet, cable TV, and reliable telephone service.
+          </p>
+          <div class="footer-socials mt-3">
+            <a href="https://www.facebook.com/share/1BN1Kn5e6u/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="mailto:tibiaocablecorp@yahoo.com" class="social-icon" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+
+        <!-- Links Column -->
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Community Channel</a></li>
+          </ul>
+        </div>
+
+        <!-- Plans Column -->
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Plans</h6>
+          <ul class="footer-links">
+            <li><a href="plans.html#residential">Residential</a></li>
+            <li><a href="plans.html#business">Business</a></li>
+            <li><a href="plans.html#application">Application</a></li>
+            <li><a href="plans.html#speedtest">Speed Test</a></li>
+          </ul>
+        </div>
+
+        <!-- Pay Online Column -->
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Legal</h6>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Pay Online</h6>
+          <ul class="footer-links">
+            <li><a href="pay-online.html">Tibiao</a></li>
+          </ul>
+        </div>
+
+
+
+      </div><!-- /.row -->
+
+      <hr class="footer-divider" />
+
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="footer-copy">
+            &copy; 2024 Tibiao Cable Corporation. All rights reserved.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+
+  <!-- ============================================================
+       BACK-TO-TOP BUTTON
+       ============================================================ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Bootstrap 5 JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
